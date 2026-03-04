@@ -1,0 +1,25 @@
+body{
+    background-color:rgb(139, 235, 219);
+}
+/* เมื่อ body มีคลาส dark-theme จะเปลี่ยนพื้นหลังและสีตัวอักษรของทั้งหน้าเว็บ */
+body.dark-theme {
+    background-color: #222;
+    color: white;
+}
+/* เมื่ออยู่ในโหมดมืด ให้กล่องเครื่องคิดเลขสีเข้มขึ้นด้วย */
+body.dark-theme #calculator {
+    background-color: #444;
+}
+h1 {
+    color:red;
+}
+#calculator{
+    text-align: center;
+    background-color:aquamarine;
+    border-radius: 10px;
+    
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    box-shadow: 10px 10px 30px 5px rgb(38, 236, 226);
+}

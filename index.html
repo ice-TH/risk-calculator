@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tool Calulate Trade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="calculator">
+        <!-- theme -->
+        <button type="button" id="themeBtn">สลับโหมดมืด/สว่าง</button>
+        
+        <h1>คำนวณความเสี่ยง</h1>
+        <label for="asset">เลือกคู่เทรด</label>
+        <select name="asset" id="asset">
+            <option value="XAU/USD">ทองคำ (XAU/USD)</option>
+            <option value="EUR/USD">คู่เงิน (EUR/USD)</option>
+        </select>
+        <br><br>
+        <label for="balance">Balance</label>
+        <input type="number" id="balance"name="balance" placeholder="enter your balance">
+        USD
+        <br>
+        <label for="risk">Risk</label>
+        <input type="number" id="risk"placeholder="enter your risk (%)">
+        %
+        <br>
+        <label for="stopLoss">Stop Loss</label>
+        <input type="number" id="stopLoss" name="sl" placeholder="enter your SL">
+        Point
+        <br><br>
+        <!-- Button  -->
+        <button type="submit" id="calculateBtn">คำนวณ</button>
+        <button type="button" id="resetBtn">ล้างข้อมูล</button>
+        <!-- Result -->
+        <h3 id="showResult">ผลลัพธ์จะแสดงตรงนี้</h3>
+        <h3 id="showLotSize">Lot Size</h3>
+        <script src = "script.js"></script>
+        
+    </div>
+</body>
+</html>
